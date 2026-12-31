@@ -56,6 +56,7 @@ void main(){
     const x = (e.clientX - r.left - (r.width - video.videoWidth * k) * p[0]) / (video.videoWidth * k), y = (e.clientY - r.top - (r.height - video.videoHeight * k) * p[1]) / (video.videoHeight * k);
     if (y > 1) return; drops = [...drops, { x, y, at: performance.now() }].slice(-MAX); if (!raf) raf = requestAnimationFrame(draw);
   });
+  addEventListener('scroll', () => { if (still || !film.classList.contains('is-live') || (!gl && !setup())) return; drops = [...drops, { x: 0.692, y: 0.652, at: performance.now() }].slice(-MAX); if (!raf) raf = requestAnimationFrame(draw); }, { once: true, passive: true });
   const begin = () => { if (!paused) { load(); sync(); } };
   if (document.readyState === 'complete') begin(); else addEventListener('load', begin, { once: true });
 }

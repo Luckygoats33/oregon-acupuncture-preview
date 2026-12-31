@@ -19,6 +19,7 @@
   --color-pale: oklch(95% 0.025 50); --color-pale-2: oklch(86% 0.045 45);
   --color-rule: oklch(74% 0.05 30);
   --color-accent: oklch(22% 0.037 205); --color-accent-hover: oklch(36% 0.068 205); --color-accent-ink: oklch(96% 0.018 35); --color-focus: oklch(22% 0.037 205);
+  --color-sun-paper: var(--color-pale); --sky-mauve: oklch(41% 0.055 330); --sky-flush: oklch(58% 0.105 18); --color-day: oklch(93% 0.042 62); --line-night: oklch(86% 0.1 72); --line-day: oklch(40% 0.07 200);
   --color-print: black;
   --font-display: "Melodrama", ui-serif, Georgia, serif; --font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
   --text-hero: clamp(3.5rem, min(11vw, 20dvh), 10.5rem); --text-page: clamp(3rem, 7.5vw, 7rem); --text-year: clamp(2.5rem, 4.6vw, 4.25rem);
@@ -32,11 +33,13 @@
   --color-paper: oklch(21% 0.034 205); --color-paper-2: oklch(26% 0.040 205); --color-paper-3: oklch(31% 0.046 205);
   --color-ink: oklch(95% 0.025 50); --color-ink-2: oklch(88% 0.04 48); --color-muted: oklch(80% 0.045 45); --color-rule: oklch(46% 0.043 205); --color-error: oklch(82% 0.11 60);
   --color-accent: oklch(86% 0.1 72); --color-accent-hover: oklch(92% 0.07 75); --color-accent-ink: oklch(17% 0.031 205); --color-focus: oklch(95% 0.025 50);
+  --color-dawn: oklch(29% 0.05 345); --color-sun-ink: oklch(95% 0.025 50); --color-sun-paper: oklch(17% 0.031 205); --sky-mauve: oklch(32% 0.05 300); --sky-flush: oklch(33% 0.06 345); --color-day: oklch(25% 0.045 300); --line-day: oklch(86% 0.1 72);
   color-scheme: dark;
 } }
 [data-theme="dark"] {
   --color-paper: oklch(21% 0.034 205); --color-paper-2: oklch(26% 0.040 205); --color-paper-3: oklch(31% 0.046 205);
   --color-ink: oklch(95% 0.025 50); --color-ink-2: oklch(88% 0.04 48); --color-muted: oklch(80% 0.045 45); --color-rule: oklch(46% 0.043 205); --color-error: oklch(82% 0.11 60);
   --color-accent: oklch(86% 0.1 72); --color-accent-hover: oklch(92% 0.07 75); --color-accent-ink: oklch(17% 0.031 205); --color-focus: oklch(95% 0.025 50);
+  --color-dawn: oklch(29% 0.05 345); --color-sun-ink: oklch(95% 0.025 50); --color-sun-paper: oklch(17% 0.031 205); --sky-mauve: oklch(32% 0.05 300); --sky-flush: oklch(33% 0.06 345); --color-day: oklch(25% 0.045 300); --line-day: oklch(86% 0.1 72);
   color-scheme: dark;
 }
