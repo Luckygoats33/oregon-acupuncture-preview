@@ -298,7 +298,7 @@ main:has(.record) .head > .mark { color: var(--color-rose); }
   .sheet .r { display: flex; flex-wrap: wrap; gap: 1pt 8pt; align-items: baseline; margin-bottom: 4pt; }
   .sheet .ln { display: flex; flex: 1 1 auto; gap: 3pt; align-items: baseline; min-width: 0; }
   .sheet .ln > b { flex: none; }
-  .sheet u { flex: 1 1 24pt; min-width: 24pt; min-height: 1.3em; padding-inline: 2pt; border-bottom: 0.6pt solid var(--color-print); text-decoration: none; font-weight: 600; overflow-wrap: anywhere; }
+  .sheet u { flex: 1 1 24pt; min-width: 24pt; min-height: 1.3em; padding-inline: 2pt; border-bottom: 0.6pt solid var(--color-print); text-decoration: none; font-weight: 600; white-space: pre-line; overflow-wrap: anywhere; }
   .sheet .bx { display: inline-flex; gap: 3pt; align-items: baseline; }
   .sheet .bx::before { content: ""; flex: none; align-self: center; width: 7.5pt; height: 7.5pt; border: 0.7pt solid var(--color-print); font: 700 8pt/7pt var(--font-body); text-align: center; }
   .sheet .bx.on { font-weight: 700; } .sheet .bx.on::before { content: "X"; }
